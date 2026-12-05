@@ -1,0 +1,195 @@
+{
+ "generated_utc": "2026-12-05 19:26",
+ "published_by": "publish_local.sh (studio session, no Actions minutes)",
+ "build": "2a39559",
+ "data_version": "c077f4c5eb41",
+ "downloads": {
+  "windows": "https://chrisp81588.github.io/game-studio-builds/tower-defense/download/TowerDefense-windows.zip",
+  "android": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-android/TowerDefense-debug.apk",
+  "android_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-android"
+ },
+ "stage": "**M7 (the professional look): all six stages have a first pass in.** A\u2013C world/outlines/effects (lead), D theme, E mobile, F menus with a hero showcase and match setup (Builder). Play it: https://chrisp81588.github.io/game-studio-builds/ . Next: polish from what Chris says on his phone; card icons; the ghost tower. Before/after shots: `reports/look/`. Build shifts run every 2 hours.",
+ "latest_report": "2026-12-05-cloud-4.md",
+ "commits": [
+  {
+   "sha": "2a39559",
+   "time_utc": "2026-12-05 19:18",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-30 Medium card weighting 0.7 -> 0.8 (top card 42% pooled over three seeds, was a real 44%); fairness 0.26; README"
+  },
+  {
+   "sha": "5472c0e",
+   "time_utc": "2026-12-05 18:57",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-30 bots aren't dealt human-only cards (prismatic picks were ~47% because bots had two real choices); daily fixtures regenerated for the new bot offers"
+  },
+  {
+   "sha": "8503dc3",
+   "time_utc": "2026-12-05 18:36",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 4 on 2026-12-05 (clean run; coach gate and gold-pad tips work; Two Roads to round 7)"
+  },
+  {
+   "sha": "ee5185c",
+   "time_utc": "2026-12-05 18:29",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-35 daily rollover test (UTC midnight, start date kept through end and resume, filed once per day); coach bot plugs gates (PB-20 tip)"
+  },
+  {
+   "sha": "63aeb8e",
+   "time_utc": "2026-12-05 17:41",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-13 gate glow for the coach's gate tip; PC-14 one draw per enemy on phones (eyes fold into the body), every round under 250 again"
+  },
+  {
+   "sha": "ef91664",
+   "time_utc": "2026-12-05 16:32",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-20 tower taps use real heights + Two Roads gate coach step, PB-21 coach steps stay 2.5 s with 'more tips'"
+  },
+  {
+   "sha": "247197e",
+   "time_utc": "2026-12-05 16:14",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-30 balance re-sweep: Hard faction knobs for Starborn (more towers) and Free Crowns (early heals); Hard vs Medium Starborn 0.50 -> ~0.58, Free Crowns 0.56 -> ~0.62 over three seeds"
+  },
+  {
+   "sha": "eb47300",
+   "time_utc": "2026-12-05 15:35",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-05 15:33 (coach tip live; Hard vs Medium slipped to 0.58, top of A's queue)"
+  },
+  {
+   "sha": "dada39d",
+   "time_utc": "2026-12-05 15:26",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-30 scorecard numbers 2026-12-05 15:26 (fairness 0.30, Hard vs Medium 0.58, top card 47%)"
+  },
+  {
+   "sha": "dee519d",
+   "time_utc": "2026-12-05 14:44",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-29 gate result (plugging the Two Roads gate lifts the coach-following player from 10-35% to 42-50% top two); PB-20 coach gate tip for B"
+  },
+  {
+   "sha": "c07420e",
+   "time_utc": "2026-12-05 14:35",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: harness --lineup runs only the custom lineup (it also played every standard lineup, about 15x slower); plug_gate bot knob for LA-29"
+  },
+  {
+   "sha": "b881769",
+   "time_utc": "2026-12-05 14:32",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: add the tower_heights tool's Godot uid file"
+  },
+  {
+   "sha": "f52f35f",
+   "time_utc": "2026-12-05 14:24",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-9 tower tap heights measured (222/240 above the fixed 3.4, up to 9.7); IslandView.tower_pick_segment; PB-20 for B"
+  },
+  {
+   "sha": "137cbcf",
+   "time_utc": "2026-12-05 13:27",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-16 coach placement tip with the good-pad glow, PB-19 event warning reads sim.event_for_round"
+  },
+  {
+   "sha": "63b36f9",
+   "time_utc": "2026-12-05 13:08",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-29 coach-following bot measured (island 35-50%, Two Roads 10-35% top two vs Easy), LA-31 sim.event_for_round + 50-seed warning test, LA-32 text length test (6 card blurbs shortened), LA-28 relay records confirmed live"
+  },
+  {
+   "sha": "f6c87ad",
+   "time_utc": "2026-12-05 12:37",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 3 on 2026-12-05 (clean run; run-2 Lows fixed; Starborn to round 7 at full King)"
+  },
+  {
+   "sha": "4612078",
+   "time_utc": "2026-12-05 11:27",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-11 good-pad glow for the coach tip (gold pads beside the road, off after two builds)"
+  },
+  {
+   "sha": "d6e8e7d",
+   "time_utc": "2026-12-05 10:49",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-18 first faction tap (default pick's intro card covered the row; ?tapdebug), PB-17 offered cards sized to the tallest card's text (all 46 checked)"
+  },
+  {
+   "sha": "6ad5aef",
+   "time_utc": "2026-12-05 09:42",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: add the play_again_check test's Godot uid file"
+  },
+  {
+   "sha": "5f9bdd3",
+   "time_utc": "2026-12-05 09:35",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-05 09:33 (Fog softened and warned; coach placement tip is the Bots fix)"
+  },
+  {
+   "sha": "bc652a3",
+   "time_utc": "2026-12-05 09:30",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-27 Play again check (phone end screen 3D off, reload, island back; Back to hub too) in the publish gate"
+  },
+  {
+   "sha": "58e87e4",
+   "time_utc": "2026-12-05 09:29",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-26 relay keeps per-match records (drops, rejoins, match time, relay-side desync check), tools/relay/records.py; the friends' matches left no data"
+  },
+  {
+   "sha": "e34a096",
+   "time_utc": "2026-12-05 08:24",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-4 King's fall is a big moment (shake, dust rings, bursts, pan, thud)"
+  },
+  {
+   "sha": "dfa65e9",
+   "time_utc": "2026-12-05 07:32",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-25 new player vs Easy within today's rules (road placement + small sends 52% top two; Easy tuning moves nothing; no data change)"
+  },
+  {
+   "sha": "ac792e5",
+   "time_utc": "2026-12-05 07:30",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: tester 12/05-2: How to play tap-through (drop every event of the closing tap), taller phone Power-up cards"
+  },
+  {
+   "sha": "3b3b6c8",
+   "time_utc": "2026-12-05 06:45",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-24 Fog softened (range cut 20% -> 12%; King damage 2.0x -> 1.5x the median event), EVENTDMG harness line; self-audit renamed LA-SA1"
+  },
+  {
+   "sha": "9faa344",
+   "time_utc": "2026-12-05 06:38",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 2 on 2026-12-05 (Play again fixed; event warning works; How to play tap-through remains)"
+  },
+  {
+   "sha": "7a969d4",
+   "time_utc": "2026-12-05 05:26",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-10 Fog shows its shorter tower range (ring at the real reach, dashed ring at the normal reach)"
+  },
+  {
+   "sha": "48ec186",
+   "time_utc": "2026-12-05 04:41",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-14 event warning in the build phase before (ribbon + wave line, matches the sim's pick), PB-15 tap guard by time with the browser's late click dropped by place"
+  },
+  {
+   "sha": "ed9e630",
+   "time_utc": "2026-12-05 04:05",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-24 self-audit, Hard bots upgrade more and heal earlier (Hard vs Medium 0.615 -> 0.645 pooled)"
+  }
+ ]
+}
