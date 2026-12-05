@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796498776|17563758';
+const CACHE_VERSION = '1796499167|5937610';
 /** @type {string} */
 const CACHE_PREFIX = 'Sky Kings-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
