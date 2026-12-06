@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-06 19:40",
- "published_by": "publish_local.sh (studio session, no Actions minutes)",
+ "generated_utc": "2026-12-06 19:50",
  "build": "47295c4",
  "data_version": "76e33e3a4e97",
  "downloads": {
-  "windows": "https://chrisp81588.github.io/game-studio-builds/tower-defense/download/TowerDefense-windows.zip",
+  "windows": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-windows/TowerDefense-windows.zip",
+  "windows_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-windows",
   "android": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-android/TowerDefense-debug.apk",
   "android_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-android"
  },
