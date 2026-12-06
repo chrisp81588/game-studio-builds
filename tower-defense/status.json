@@ -1,0 +1,189 @@
+{
+ "generated_utc": "2026-12-06 16:35",
+ "published_by": "publish_local.sh (studio session, no Actions minutes)",
+ "build": "a2f53f0",
+ "data_version": "f7f47382117e",
+ "downloads": {
+  "windows": "https://chrisp81588.github.io/game-studio-builds/tower-defense/download/TowerDefense-windows.zip",
+  "android": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-android/TowerDefense-debug.apk",
+  "android_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-android"
+ },
+ "stage": "**M7 (the professional look): all six stages have a first pass in.** A\u2013C world/outlines/effects (lead), D theme, E mobile, F menus with a hero showcase and match setup (Builder). Play it: https://chrisp81588.github.io/game-studio-builds/ . Next: polish from what Chris says on his phone; card icons; the ghost tower. Before/after shots: `reports/look/`. Build shifts run every 2 hours.",
+ "latest_report": "2026-12-06-cloud-3.md",
+ "commits": [
+  {
+   "sha": "a2f53f0",
+   "time_utc": "2026-12-06 16:28",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-33 wave box fades under the send arc, PB-34 send amount checked, remove dead coming-soon map code"
+  },
+  {
+   "sha": "1782766",
+   "time_utc": "2026-12-06 15:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-06 15:33 (coach send tip live; Store 1.0.866.0; Stoneforged the last Bots gap)"
+  },
+  {
+   "sha": "9c4c2e5",
+   "time_utc": "2026-12-06 15:29",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: self-audit for the 'reads as complete' rule: test_no_build_status_words over data text; 'Alpha'/'Alpha Call' talents renamed Pack Leader / Pack Call"
+  },
+  {
+   "sha": "c04d6ba",
+   "time_utc": "2026-12-06 15:08",
+   "who": "Claude",
+   "what": "Plan: standing rule, no prototype/alpha wording in game"
+  },
+  {
+   "sha": "361b4ca",
+   "time_utc": "2026-12-06 15:00",
+   "who": "Claude",
+   "what": "Store package 1.0.866.0 (no prototype wording)"
+  },
+  {
+   "sha": "6a09edb",
+   "time_utc": "2026-12-06 14:50",
+   "who": "Claude",
+   "what": "Lead: remove prototype/alpha/coming-soon wording for the Store build (Chris 12/06); Roadmap hidden from the hub; banner test follows phone pose"
+  },
+  {
+   "sha": "e8689a3",
+   "time_utc": "2026-12-06 14:43",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: send banner test expects the phone pose when headless reports a phone"
+  },
+  {
+   "sha": "f30be00",
+   "time_utc": "2026-12-06 14:33",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: sender banners 1.5x on phones (tester 12/06-3 Low 2)"
+  },
+  {
+   "sha": "0d4a616",
+   "time_utc": "2026-12-06 14:26",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-24 send arc ends beside the rival's face in screen space (arrowhead was under the This round box on phones); --sendarc uses PB-32's face rect; PB-33 filed"
+  },
+  {
+   "sha": "d4e6ec9",
+   "time_utc": "2026-12-06 13:29",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-32 coach send steps draw the send arc to the rival and pulse Send; send tip's third no longer floored at 20"
+  },
+  {
+   "sha": "c4d9e61",
+   "time_utc": "2026-12-06 13:09",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-44 coach send tip measured (11 of 16 map/faction at 50%+ top two vs Easy; Stoneforged 31-48%, sending 45% gives 73%; fix named)"
+  },
+  {
+   "sha": "66c4c04",
+   "time_utc": "2026-12-06 12:37",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 3 on 2026-12-06 (clean run; coach send tip, 20g Retool, Fog ring seen; Bend to round 7)"
+  },
+  {
+   "sha": "34ea003",
+   "time_utc": "2026-12-06 12:18",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-44 coach bot follows PB-31 (one send in round 1, then a third of its gold each round); test updated"
+  },
+  {
+   "sha": "96e7eb5",
+   "time_utc": "2026-12-06 11:58",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-23 (self-audit, faction identity) sent units carry their sender's banner on phones again, one MultiMesh per faction"
+  },
+  {
+   "sha": "4c51a26",
+   "time_utc": "2026-12-06 11:26",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-22 send tip arc (gold dotted arc from your King to the rival's face, off after the first send); PB-32 filed"
+  },
+  {
+   "sha": "93c1574",
+   "time_utc": "2026-12-06 10:38",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-31 coach send tip (a third of your gold, amount shown, round 4 reminder for low senders)"
+  },
+  {
+   "sha": "78873d4",
+   "time_utc": "2026-12-06 10:28",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-45 early Retool 20 gold before round 6 (affordable after spending 43% -> 56% for a new player); test; two Retool tests check the full price at round 6"
+  },
+  {
+   "sha": "6bacd2a",
+   "time_utc": "2026-12-06 10:06",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-45 tools/retool_afford.gd (Retool affordability on weakness rounds 3-7)"
+  },
+  {
+   "sha": "d523487",
+   "time_utc": "2026-12-06 10:04",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-41 Hard vs Medium per faction after the tiebreak, three seeds pooled: 0.68/0.68/0.67/0.65, every faction at target, no change"
+  },
+  {
+   "sha": "6be44e9",
+   "time_utc": "2026-12-06 09:35",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-06 09:33 queue items (PB-31 coach send tip, LA-44/45, PC-22)"
+  },
+  {
+   "sha": "b55901c",
+   "time_utc": "2026-12-06 09:35",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-06 09:33 (tiebreak hid that coached new players lose to Easy; coach send tip to top of B)"
+  },
+  {
+   "sha": "0f60688",
+   "time_utc": "2026-12-06 09:17",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-43 decisions-human.md row for cloud-2 (no box numbers for the played match)"
+  },
+  {
+   "sha": "4dc3ea9",
+   "time_utc": "2026-12-06 08:28",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-21 Fork look pass: weather motes soft and round (were square boxes), Starborn spire shorter and kept out of the road's line of sight"
+  },
+  {
+   "sha": "ff9177f",
+   "time_utc": "2026-12-06 07:38",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-29/30 nothing covers the end moments (banners, hints, card pick), coming-soon tap explains itself, decisions box collapsed"
+  },
+  {
+   "sha": "58c7306",
+   "time_utc": "2026-12-06 07:36",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-40 re-measure after the tiebreak (coach one-send 0-2%, a third of gold 46-77%; earlier numbers were seat-order ties), LA-42 Medium not too soft (52%); PB item for the coach send tip"
+  },
+  {
+   "sha": "1b797d1",
+   "time_utc": "2026-12-06 07:06",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-40 round-cap tiebreak (equal King health: damage to rival Kings, then gold earned, then seat; was seat order), test"
+  },
+  {
+   "sha": "67d2f8f",
+   "time_utc": "2026-12-06 06:38",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 2 on 2026-12-06 (clean run; run-1 Lows fixed; Spiral to round 7)"
+  },
+  {
+   "sha": "8d9c776",
+   "time_utc": "2026-12-06 05:48",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-20 alpha clip v2 (60 s first match at phone size, coach to winner crown) and tools/alpha_capture; PB-30 filed"
+  },
+  {
+   "sha": "dd6e6a1",
+   "time_utc": "2026-12-06 05:29",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-19 end moments on phones (crown centered under the banner band, 2nd/3rd and King's fall centered, crown no longer inside upright Kings); --endflow capture; PB-29 filed"
+  }
+ ]
+}
