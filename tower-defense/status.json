@@ -1,0 +1,195 @@
+{
+ "generated_utc": "2026-12-12 17:39",
+ "published_by": "publish_local.sh (studio session, no Actions minutes)",
+ "build": "6a05ec3",
+ "data_version": "6b36fd0dca42",
+ "downloads": {
+  "windows": "https://chrisp81588.github.io/game-studio-builds/tower-defense/download/TowerDefense-windows.zip",
+  "android": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-android/TowerDefense-debug.apk",
+  "android_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-android"
+ },
+ "stage": "**M7 (the professional look): all six stages have a first pass in.** A\u2013C world/outlines/effects (lead), D theme, E mobile, F menus with a hero showcase and match setup (Builder). Play it: https://chrisp81588.github.io/game-studio-builds/ . Next: polish from what Chris says on his phone; card icons; the ghost tower. Before/after shots: `reports/look/`. Build shifts run every 2 hours.",
+ "latest_report": "2026-12-12-cloud-3.md",
+ "commits": [
+  {
+   "sha": "6a05ec3",
+   "time_utc": "2026-12-12 17:30",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-88 Reduce effects cuts sparks, bursts, keep smoke and Titan glow; PC-89 rival keeps checked (look_compare --rivalhp)"
+  },
+  {
+   "sha": "451fc80",
+   "time_utc": "2026-12-12 16:36",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-104 King lines wait behind round warnings; PB-105 Reduce effects setting; PB-103 Round 10 buttons laid out (waiting on LA-100)"
+  },
+  {
+   "sha": "b6aa3d2",
+   "time_utc": "2026-12-12 15:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-12 15:33 (both scares on ?try; King under pressure shows; queues topped up)"
+  },
+  {
+   "sha": "326323b",
+   "time_utc": "2026-12-12 15:20",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-SA25 local online soak after today's sim changes (4 of 4 clean, no desync)"
+  },
+  {
+   "sha": "8ac78dd",
+   "time_utc": "2026-12-12 14:32",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-70 started (simtower captures; crop method needs isolated pads); README status"
+  },
+  {
+   "sha": "34ca4c4",
+   "time_utc": "2026-12-12 14:29",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-87 keep smoke and embers follow the sim's King band (LA-98); look_compare prints a simtower's screen spot"
+  },
+  {
+   "sha": "2d9a2fd",
+   "time_utc": "2026-12-12 13:47",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-102 King-band lines in the match (your King below/back over half, rival under 25%); demo=kinghalf"
+  },
+  {
+   "sha": "fc60a01",
+   "time_utc": "2026-12-12 12:44",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 3 on 2026-12-12 (clean run; tap guard saves Reroll and upgrade; ?scare=2 armed; Bend to round 7)"
+  },
+  {
+   "sha": "6ddcb1c",
+   "time_utc": "2026-12-12 12:25",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-98 King-band events (50/25% with hysteresis) for under-pressure effects; test_king_band_events; PC-87, PB-102"
+  },
+  {
+   "sha": "d99fb1f",
+   "time_utc": "2026-12-12 11:30",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-85 keep smokes from half health, embers from a quarter; PC-86 ?scare=2 Titan bigger, darker, glowing cracks"
+  },
+  {
+   "sha": "04b5e71",
+   "time_utc": "2026-12-12 10:32",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-100 ?scare=2 = Titan HP x1.4; PB-101 both scares side by side on the ?try card; islands note under hub popups"
+  },
+  {
+   "sha": "f5678e5",
+   "time_utc": "2026-12-12 09:58",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-SA24 player King kept per map vs Easy (99-100%) and Hard (35-54%)"
+  },
+  {
+   "sha": "854507f",
+   "time_utc": "2026-12-12 09:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-12 09:33 (empty-shift alarm for C; ?scare=2 and ?try ready)"
+  },
+  {
+   "sha": "59bd5c3",
+   "time_utc": "2026-12-12 09:17",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-B11 answered (SCARE_2 = Titan HP x1.4, B's line); PB-100 updated"
+  },
+  {
+   "sha": "cbf5701",
+   "time_utc": "2026-12-12 08:34",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-82 Store screenshots 12-12 (hub, build, fight, Titan, Victory; phone and PC); PC-83 slow-phone fps run (flat, renderer-bound here)"
+  },
+  {
+   "sha": "6da6f43",
+   "time_utc": "2026-12-12 08:29",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-96 stronger scare picked (Titan HP x1.4: 0 deaths in 500, median low 64-94%); PB-100 filed for ?scare=2; README"
+  },
+  {
+   "sha": "ecb1266",
+   "time_utc": "2026-12-12 07:58",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-97 Medium per-map knobs (Spiral sharper, Fork looser): King kept vs Medium 48-59% on every map"
+  },
+  {
+   "sha": "279eb5b",
+   "time_utc": "2026-12-12 07:30",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-99 Reroll and tower Upgrade/Sell ignore taps right after they appear; ?scare=2 wired (LA-B11 for A)"
+  },
+  {
+   "sha": "26c5da0",
+   "time_utc": "2026-12-12 07:03",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-97 per-map Medium knob hook (MEDIUM_MAP_KNOBS, empty for now)"
+  },
+  {
+   "sha": "9176616",
+   "time_utc": "2026-12-12 06:47",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 2 on 2026-12-12 (clean run; ?try card opens the scare; Two Roads to round 8 at full King)"
+  },
+  {
+   "sha": "da4af41",
+   "time_utc": "2026-12-12 06:27",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-96 scare rule takes count and hp_mult (for ?scare=2); sweep tool --scare-* options; test"
+  },
+  {
+   "sha": "e9039d5",
+   "time_utc": "2026-12-12 05:39",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-82 Low sea as its own small unshaded shader (slow-phone first draw 2.45 -> 2.02 s, same look)"
+  },
+  {
+   "sha": "caf2208",
+   "time_utc": "2026-12-12 04:41",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-97 ?try links card for Chris; PB-98 hub islands fill in piece by piece (slow phone worst frame 6.9 s -> 2.5 s); PC-82 filed"
+  },
+  {
+   "sha": "bdda350",
+   "time_utc": "2026-12-12 03:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-12 03:33 (queue cleared overnight; scare safe but mild; queues topped up)"
+  },
+  {
+   "sha": "b2edcf1",
+   "time_utc": "2026-12-12 03:21",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-SA23 today's game plays clean on the old live relay (3 soak matches, one drop, no desync)"
+  },
+  {
+   "sha": "db2212f",
+   "time_utc": "2026-12-12 03:19",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-C1 Store package uses make_logos.py (crest tiles) and a navy splash screen; manifest checked with makemsix"
+  },
+  {
+   "sha": "42e7fae",
+   "time_utc": "2026-12-12 02:41",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-79 Store tiles and splash from the crest (LA-C1 filed for the package hookup); hub landmark moved into view, Wildkin stones"
+  },
+  {
+   "sha": "658b34e",
+   "time_utc": "2026-12-12 01:29",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-96 'Drawing the islands...' during the hub's first 3D draw; lobby sends loading only to relays that list it (LA-94)"
+  },
+  {
+   "sha": "f673052",
+   "time_utc": "2026-12-12 01:13",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-95 scare sweep, 500 matches (0 deaths, low under 60% in ~5%); table for Chris; README"
+  },
+  {
+   "sha": "7ef4bb4",
+   "time_utc": "2026-12-12 00:53",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-49 daily numbers 12-12 (no alarms; Hard vs Medium 0.66; drift: fairness 0.38 -> 0.24 vs baseline, better)"
+  }
+ ]
+}
