@@ -1,0 +1,195 @@
+{
+ "generated_utc": "2026-12-19 14:54",
+ "published_by": "publish_local.sh (studio session, no Actions minutes)",
+ "build": "43f170f",
+ "data_version": "6c381ac375bb",
+ "downloads": {
+  "windows": "https://chrisp81588.github.io/game-studio-builds/tower-defense/download/TowerDefense-windows.zip",
+  "android": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-android/TowerDefense-debug.apk",
+  "android_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-android"
+ },
+ "stage": "**M7 (the professional look): all six stages have a first pass in.** A\u2013C world/outlines/effects (lead), D theme, E mobile, F menus with a hero showcase and match setup (Builder). Play it: https://chrisp81588.github.io/game-studio-builds/ . Next: polish from what Chris says on his phone; card icons; the ghost tower. Before/after shots: `reports/look/`. Build shifts run every 2 hours.",
+ "latest_report": "2026-12-19-cloud-3.md",
+ "commits": [
+  {
+   "sha": "43f170f",
+   "time_utc": "2026-12-19 14:34",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: self-audit, the King's threat ring grows to hold a second row of attackers (tester's round-14 crowd stood outside it); look_compare --atking packs units closer"
+  },
+  {
+   "sha": "c6aa371",
+   "time_utc": "2026-12-19 14:04",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-175 shot; latest phone review shots (publish refresh) [skip render]"
+  },
+  {
+   "sha": "433fc82",
+   "time_utc": "2026-12-19 13:35",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-175 tester 12-19 cloud 3 Low 1: past matches tag King cap / Hit once; Match history drops (0) [skip render]"
+  },
+  {
+   "sha": "7a4d5ed",
+   "time_utc": "2026-12-19 13:10",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 3 on 2026-12-19 (King cap 50% try: no one-round wipe, to round 15; alarm seen live)"
+  },
+  {
+   "sha": "697b77e",
+   "time_utc": "2026-12-19 12:44",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: latest phone screens of 940fe97 (publish refresh, first live check PASS)"
+  },
+  {
+   "sha": "940fe97",
+   "time_utc": "2026-12-19 12:23",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-144 live check after every publish (plays to round 2, rolls back on any error); live_check.js"
+  },
+  {
+   "sha": "1ed0700",
+   "time_utc": "2026-12-19 12:11",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the fcc6914 publish (PC-131); live web build checked: 0 console errors into the first round"
+  },
+  {
+   "sha": "fcc6914",
+   "time_utc": "2026-12-19 11:38",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-131 warm_smoke covers every Legendary (attack, abilities, King spells, pressure look) and all 46 unit bodies on Low and High, fails on shader errors; 5 runs in a row OK"
+  },
+  {
+   "sha": "588eaad",
+   "time_utc": "2026-12-19 11:36",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-174 shots; latest phone review shots (publish refresh) [skip render]"
+  },
+  {
+   "sha": "b9aa205",
+   "time_utc": "2026-12-19 11:11",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-174 fix: the spell tip takes its blurb from the race data (the sim's spell state has none); latest phone review shots [skip render]"
+  },
+  {
+   "sha": "fd000fd",
+   "time_utc": "2026-12-19 10:35",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-174 first King alarm teaches the spell once (hint with its blurb, gold ring on the button) [skip render]"
+  },
+  {
+   "sha": "e4aa5e0",
+   "time_utc": "2026-12-19 09:39",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-SA47 King spells don't stop one-round wipes (earlier heal / nova measured); seat check --coach-knob"
+  },
+  {
+   "sha": "3607003",
+   "time_utc": "2026-12-19 09:33",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-19 09:33 (3 h live error box fixed; live check after publish queued; King-wipe options ready)"
+  },
+  {
+   "sha": "1666cf5",
+   "time_utc": "2026-12-19 09:09",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the e35113d publish (PC-130 King-threat rings, PC-B5)"
+  },
+  {
+   "sha": "e35113d",
+   "time_utc": "2026-12-19 08:38",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-130 units at your King step out in front of it with red rings, and a red ring circles the King while it is hit; PC-B5 warm-up viewports free without a lambda capture (warm_smoke now repros it)"
+  },
+  {
+   "sha": "8af1244",
+   "time_utc": "2026-12-19 08:13",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-173 shot; latest phone review shots (publish refresh) [skip render]"
+  },
+  {
+   "sha": "3a842ca",
+   "time_utc": "2026-12-19 07:53",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PC-B5 for Builder C (warm_smoke flaky, blocked a publish) [skip render]"
+  },
+  {
+   "sha": "c41b2fe",
+   "time_utc": "2026-12-19 07:37",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-173 King-wipe try links live (?kingcap=N, ?unithits=N set the sim rules on plain offline matches) [skip render]"
+  },
+  {
+   "sha": "e028f23",
+   "time_utc": "2026-12-19 07:05",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-143 King-wipe options for Chris (hit once, round cap, hit limit; all tiers); try links filed (PB-173); replays carry both settings"
+  },
+  {
+   "sha": "1b6a80e",
+   "time_utc": "2026-12-19 07:02",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 2 on 2026-12-19 (error box gone; Bend vs Medium to round 13, one-round wipe again)"
+  },
+  {
+   "sha": "d41798f",
+   "time_utc": "2026-12-19 06:08",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the PC-B4 publish; live web match checked to round 2 with no engine errors"
+  },
+  {
+   "sha": "01bc35e",
+   "time_utc": "2026-12-19 05:41",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-B4 test follows the box-based crack warm-up (was checking the removed King-copy line)"
+  },
+  {
+   "sha": "dceb37e",
+   "time_utc": "2026-12-19 05:33",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: PC-B4 fixed, pressure warm-up compiles the crack shader on a box (a King copy logged material errors: Something broke on every match); publish runs a rendered warm-up smoke check"
+  },
+  {
+   "sha": "8e70355",
+   "time_utc": "2026-12-19 05:11",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: README status notes the live Something broke box (PC-B4) [skip render]"
+  },
+  {
+   "sha": "c6741f9",
+   "time_utc": "2026-12-19 05:11",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-172 shots; urgent PC-B4 for Builder C (every match opens with Something broke: pressure warm-up material null); latest phone review shots [skip render]"
+  },
+  {
+   "sha": "b67c63b",
+   "time_utc": "2026-12-19 04:44",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-172 King alarm names the spell to press and pulses the ready spell gems; ?demo=kingalarm hook [skip render]"
+  },
+  {
+   "sha": "cddad5c",
+   "time_utc": "2026-12-19 04:38",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-B19 one-round King wipes measured for Chris (two optional rules, off by default; seat check wipe line)"
+  },
+  {
+   "sha": "5fe86a5",
+   "time_utc": "2026-12-19 03:33",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-19 03:33 (one-round King wipes: callout shipped, options queued for Chris)"
+  },
+  {
+   "sha": "e0cda22",
+   "time_utc": "2026-12-19 02:52",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: latest phone review shots (publish refresh) [skip render]"
+  },
+  {
+   "sha": "f562750",
+   "time_utc": "2026-12-19 02:49",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after King-pressure warm publish"
+  }
+ ]
+}
