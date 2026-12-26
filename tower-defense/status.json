@@ -1,0 +1,195 @@
+{
+ "generated_utc": "2026-12-26 10:50",
+ "published_by": "publish_local.sh (studio session, no Actions minutes)",
+ "build": "a84aba4",
+ "data_version": "ec7d0c046cb9",
+ "downloads": {
+  "windows": "https://chrisp81588.github.io/game-studio-builds/tower-defense/download/TowerDefense-windows.zip",
+  "android": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-android/TowerDefense-debug.apk",
+  "android_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-android"
+ },
+ "stage": "**M7 (the professional look): all six stages have a first pass in.** A\u2013C world/outlines/effects (lead), D theme, E mobile, F menus with a hero showcase and match setup (Builder). Play it: https://chrisp81588.github.io/game-studio-builds/ . Next: polish from what Chris says on his phone; card icons; the ghost tower. Before/after shots: `reports/look/`. Build shifts run every 2 hours.",
+ "latest_report": "2026-12-26-cloud-2.md",
+ "commits": [
+  {
+   "sha": "a84aba4",
+   "time_utc": "2026-12-26 10:33",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: hint ribbon ends beside an open tower panel (PB-229) [skip render]"
+  },
+  {
+   "sha": "118650a",
+   "time_utc": "2026-12-26 10:32",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: self-audit after the Lantern and Wildkin coach steps, all in band (LA-189)"
+  },
+  {
+   "sha": "997c0bb",
+   "time_utc": "2026-12-26 10:18",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: latest-phone shots after the 40bac33 publish [skip render]"
+  },
+  {
+   "sha": "40bac33",
+   "time_utc": "2026-12-26 09:46",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: coach advises Wildkin 60% of its gold on The Spiral, King kept 74% -> 66% (LA-188 step 2)"
+  },
+  {
+   "sha": "f3acacb",
+   "time_utc": "2026-12-26 09:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-26 09:33 (A recovered: Free Crowns and Wildkin Spiral fixes)"
+  },
+  {
+   "sha": "2715e59",
+   "time_utc": "2026-12-26 09:05",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the 914eade publish"
+  },
+  {
+   "sha": "914eade",
+   "time_utc": "2026-12-26 08:35",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: damage numbers 1.8x on phones (were about 6 px tall) (PC-163, tester 12-26 cloud 2)"
+  },
+  {
+   "sha": "8047fb8",
+   "time_utc": "2026-12-26 08:12",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: latest-phone shots after the 8c2c9d8 publish [skip render]"
+  },
+  {
+   "sha": "4e2476e",
+   "time_utc": "2026-12-26 07:55",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: latest-phone shots after the 8dd5202 publish [skip render]"
+  },
+  {
+   "sha": "8c2c9d8",
+   "time_utc": "2026-12-26 07:40",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: mixed-neighbor bonus in the tower panel and a one-time tip for the gold star (PB-228) [skip render]"
+  },
+  {
+   "sha": "8dd5202",
+   "time_utc": "2026-12-26 07:24",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: burrower, summoner and thief hints say what beats them (LA-B21)"
+  },
+  {
+   "sha": "d71f42f",
+   "time_utc": "2026-12-26 07:09",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: latest-phone shots after the e580857 publish [skip render]"
+  },
+  {
+   "sha": "cc2355a",
+   "time_utc": "2026-12-26 07:06",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 2 on 2026-12-26 (clean run; Wildkin Bend vs Medium 15 rounds, 3rd at 6% King)"
+  },
+  {
+   "sha": "e580857",
+   "time_utc": "2026-12-26 06:36",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: coach advises Wildkin half its gold on The Spiral (84% -> 74% King kept); coach bot follows map-only coach entries (LA-188)"
+  },
+  {
+   "sha": "3622402",
+   "time_utc": "2026-12-26 06:03",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the 7072a28 publish"
+  },
+  {
+   "sha": "7072a28",
+   "time_utc": "2026-12-26 05:38",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: gold stars between mixed-type neighbor towers in the build phase (PC-162, self-audit)"
+  },
+  {
+   "sha": "5c8fdc8",
+   "time_utc": "2026-12-26 05:28",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: latest-phone shots after the 7fb46d2 publish [skip render]"
+  },
+  {
+   "sha": "3e0bd12",
+   "time_utc": "2026-12-26 05:08",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-186 closed, Starborn on Two Roads 61% after LA-185, no step"
+  },
+  {
+   "sha": "7fb46d2",
+   "time_utc": "2026-12-26 04:53",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: Aether Lantern range 5.0 -> 4.5, Free Crowns on The Spiral 68% -> 63% King kept (LA-185)"
+  },
+  {
+   "sha": "f6f865c",
+   "time_utc": "2026-12-26 04:51",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: latest-phone shots after the 68d6216 publish [skip render]"
+  },
+  {
+   "sha": "68d6216",
+   "time_utc": "2026-12-26 04:30",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: HUD line when a Bomber knocks out your tower (PB-227); LA-B21 filed for A [skip render]"
+  },
+  {
+   "sha": "f06b16e",
+   "time_utc": "2026-12-26 03:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2026-12-26 03:33 (empty-shift alarm A, stuck: scorecard ate the night shifts)"
+  },
+  {
+   "sha": "8dc389b",
+   "time_utc": "2026-12-26 03:19",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: daily numbers 2026-12-26, no drift (LA-49)"
+  },
+  {
+   "sha": "0ae6ace",
+   "time_utc": "2026-12-26 02:22",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: scorecard_numbers.sh can resume a run the 2-hour limit stopped (SCORE_DIR)"
+  },
+  {
+   "sha": "cc5d394",
+   "time_utc": "2026-12-26 03:05",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the 4b5ec1f publish"
+  },
+  {
+   "sha": "4b5ec1f",
+   "time_utc": "2026-12-26 02:35",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: damage numbers show armor: resisted hits dull and smaller, weak-armor hits bigger (PC-161, self-audit)"
+  },
+  {
+   "sha": "d6461f5",
+   "time_utc": "2026-12-26 01:31",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: self-audit PC hint log, filled hub at 640, colorblind HUD, all clean (PB-226) [skip render]"
+  },
+  {
+   "sha": "358d041",
+   "time_utc": "2026-12-26 01:01",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 1 on 2026-12-26 (clean run; both alarm lines name the Rally button)"
+  },
+  {
+   "sha": "98dda9d",
+   "time_utc": "2026-12-25 23:44",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: phone memory soak on 1b92f1f PASS (peak 58.4 MB); end-to-end Mirror Court ghost test (PC-160)"
+  },
+  {
+   "sha": "2c78e76",
+   "time_utc": "2026-12-25 23:03",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: latest-phone shots after the 1b92f1f publish [skip render]"
+  }
+ ]
+}
