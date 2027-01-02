@@ -1,0 +1,195 @@
+{
+ "generated_utc": "2027-01-02 16:49",
+ "published_by": "publish_local.sh (studio session, no Actions minutes)",
+ "build": "0b6637e",
+ "data_version": "fd63172eec68",
+ "downloads": {
+  "windows": "https://chrisp81588.github.io/game-studio-builds/tower-defense/download/TowerDefense-windows.zip",
+  "android": "https://github.com/chrisp81588/game-studio-builds/releases/download/latest-android/TowerDefense-debug.apk",
+  "android_page": "https://github.com/chrisp81588/game-studio-builds/releases/tag/latest-android"
+ },
+ "stage": "**M7 (the professional look): all six stages have a first pass in.** A\u2013C world/outlines/effects (lead), D theme, E mobile, F menus with a hero showcase and match setup (Builder). Play it: https://chrisp81588.github.io/game-studio-builds/ . Next: polish from what Chris says on his phone; card icons; the ghost tower. Before/after shots: `reports/look/`. Build shifts run every 2 hours.",
+ "latest_report": "2027-01-02-cloud-3.md",
+ "commits": [
+  {
+   "sha": "0b6637e",
+   "time_utc": "2027-01-02 16:31",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-290 tower tile line says green pad [skip render]"
+  },
+  {
+   "sha": "b480425",
+   "time_utc": "2027-01-02 15:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2027-01-02 15:33 (LA-P1 done; redeploy failed again; feedback host blocked)"
+  },
+  {
+   "sha": "eff7be0",
+   "time_utc": "2027-01-02 15:09",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the cd463cd publish"
+  },
+  {
+   "sha": "cd463cd",
+   "time_utc": "2027-01-02 14:38",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: towers and the legendary fade while they hide an attacked King (PC-219)"
+  },
+  {
+   "sha": "752e5c7",
+   "time_utc": "2027-01-02 14:03",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: latest-phone shots after the 8ba4805 publish, PB-289 after shot [skip render]"
+  },
+  {
+   "sha": "8ba4805",
+   "time_utc": "2027-01-02 13:33",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-289 campaign coach cards hold the build clock [skip render]"
+  },
+  {
+   "sha": "c411bb0",
+   "time_utc": "2027-01-02 13:11",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-255 Scrap Yard bot rule tried, no gain, reverted"
+  },
+  {
+   "sha": "2d34b0f",
+   "time_utc": "2027-01-02 13:05",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 3 on 2027-01-02 (37-Brute final send vs Medium; no new bugs)"
+  },
+  {
+   "sha": "1ae9768",
+   "time_utc": "2027-01-02 11:33",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: latest-phone shots after the b12657b publish [skip render]"
+  },
+  {
+   "sha": "54ed94f",
+   "time_utc": "2027-01-02 11:31",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: phone Low vs High check; memory soak PASS, peak 60.3 MB (PC-218)"
+  },
+  {
+   "sha": "b12657b",
+   "time_utc": "2027-01-02 11:06",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-P1 Packrunner and Crown Courier reach a King (HP 95 and 165)"
+  },
+  {
+   "sha": "415176a",
+   "time_utc": "2027-01-02 11:00",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: latest-phone shots after the 28c8a7e publish, PB-288 after shot [skip render]"
+  },
+  {
+   "sha": "ac6a049",
+   "time_utc": "2027-01-02 10:38",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-254 second-seed stamps for nine weak cards"
+  },
+  {
+   "sha": "28c8a7e",
+   "time_utc": "2027-01-02 10:30",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-288 Endless result line stops repeating the grid and title [skip render]"
+  },
+  {
+   "sha": "9be267f",
+   "time_utc": "2027-01-02 09:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2027-01-02 09:33 feedback line"
+  },
+  {
+   "sha": "7e10c21",
+   "time_utc": "2027-01-02 09:34",
+   "who": "Claude (Producer)",
+   "what": "Producer: 2027-01-02 09:33 (Meteor Call bots, Rally Horn 8 s; LA-P1 17 shifts)"
+  },
+  {
+   "sha": "05c44c6",
+   "time_utc": "2027-01-02 08:51",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the 8f8d94e publish"
+  },
+  {
+   "sha": "8f8d94e",
+   "time_utc": "2027-01-02 08:28",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: phone draw gate baseline 255 -> 190 (today's boards read 168-195) (PC-217)"
+  },
+  {
+   "sha": "d60b887",
+   "time_utc": "2027-01-02 08:21",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-287 a waiting hint isn't queued twice; latest-phone shots after b9cd406 [skip render]"
+  },
+  {
+   "sha": "94efeb6",
+   "time_utc": "2027-01-02 07:40",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: latest-phone shots after the d3525ee publish [skip render]"
+  },
+  {
+   "sha": "b9cd406",
+   "time_utc": "2027-01-02 07:39",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-285 ground taps stay quiet in a horde fight; PB-286 King lines in a fight say next build [skip render]"
+  },
+  {
+   "sha": "d3525ee",
+   "time_utc": "2027-01-02 07:13",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-253 Rally Horn lasts 8 s (was 5; -0.15 -> -0.02 placement)"
+  },
+  {
+   "sha": "217ef28",
+   "time_utc": "2027-01-02 07:07",
+   "who": "Claude (Tester)",
+   "what": "Playtest report: cloud 2 on 2027-01-02 (round 15 by hand: 13 Golems beat a 1195 King; tap tip replaces horde line, Low)"
+  },
+  {
+   "sha": "72425ca",
+   "time_utc": "2027-01-02 06:43",
+   "who": "Claude (Builder A)",
+   "what": "Builder A: LA-252 Rally Horn timing tried and reverted (no better)"
+  },
+  {
+   "sha": "7b753e4",
+   "time_utc": "2027-01-02 06:28",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: latest-phone shots after the ef1724b publish; PB-284 confirmed live [skip render]"
+  },
+  {
+   "sha": "77c079e",
+   "time_utc": "2027-01-02 06:12",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: safe_push keeps the newer build's review shots on a conflict (PC-216)"
+  },
+  {
+   "sha": "0edbb45",
+   "time_utc": "2027-01-02 06:07",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: latest-phone shots after the 3ff599b publish (the live build)"
+  },
+  {
+   "sha": "ef1724b",
+   "time_utc": "2027-01-02 05:54",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-284c the delayed build-phase anti-air tip uses fight words after Ready [skip render]"
+  },
+  {
+   "sha": "3ff599b",
+   "time_utc": "2027-01-02 05:35",
+   "who": "Claude (Builder C)",
+   "what": "Builder C: look_compare --high; every shot names its graphics level (PC-216)"
+  },
+  {
+   "sha": "6d08f68",
+   "time_utc": "2027-01-02 05:14",
+   "who": "Claude (Builder B)",
+   "what": "Builder B: PB-284b fight wording follows in_fight (the phase check was false at fight start) [skip render]"
+  }
+ ]
+}
